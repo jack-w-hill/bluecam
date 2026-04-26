@@ -1,9 +1,9 @@
 Package: bluecam
-Title: What the Package Does (One Line, Title Case)
+Title: Tools for the ACCU Scheme tidal restoration method
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
+    person("Jack", "Hill", , "jack.hill@uqconnect.edu.au", role = c("aut", "cre"))
+Description: Tools to engage with the Australian Carbon Credit Unit Scheme's tidal restoration method. The main tool is BlueCAM (the blue carbon abatement model). Also included is a forward-looking version of BlueCAM, the FAE (forward abatement estimator).
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
